@@ -1,0 +1,25 @@
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# Local test tools and generated artifacts
+node_modules/
+test-results/
+playwright-report/
+coverage/
+*.log
+*.zip
+
+# Local credentials and SAP connection settings
+.env
+.env.*
+*.pem
+*.pfx
+sapnwrfc.ini
+saplogon.ini
+SAPUILandscape*.xml
