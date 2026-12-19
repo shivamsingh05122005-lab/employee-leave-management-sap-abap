@@ -49,6 +49,12 @@ The [public demo](https://shivamsingh05122005-lab.github.io/employee-leave-manag
 
 abaplint 2.120.149 reported zero findings with its on-premise 750 setting for the seven ABAP sources. For the check, copies were named as class, test include and report files. Five temporary field layouts represented the four tables and the view. Basic public [abaplint dependency definitions](https://github.com/abaplint/deps/tree/a3620e7afd8066683cd3b50c212fb685146e4cc1) supplied exception base classes. Parser and syntax checks ran with unresolved external types tolerated. This check cannot establish the signatures of installed SAP objects or replace a syntax check on the target system.
 
+## ABAP Cloud console checks
+
+The separate [Eclipse ADT application](../abap/cloud/README.md) passed abaplint 2.120.149 in Cloud language mode. Using @abaplint/transpiler-cli and @abaplint/runtime 2.15.5 with [Open ABAP Core](https://github.com/open-abap/open-abap-core/tree/2cb1c4bef686e87ae53de9c9b51fcd7552d4c8a2), all 12 methods of LTC_LEAVEFLOW ran successfully. The checks include leap days, invalid and reversed dates, missing master records, maximum duration, overlapping requests, independent employees, manager assignment, one-time decisions, reapplication and reporting.
+
+The same local runtime executed the console entry point. It returned three request rows in the expected order with durations of two, one and one days and statuses A, R and P. These are local transpiler results. SAP ADT activation and server-side ABAP Unit are separate checks.
+
 ## SAP test plan
 
 **All cases below are unexecuted.** Run in a dedicated development client after following the [setup guide](sap-setup-guide.md). Record system release, client, execution date and evidence separately.

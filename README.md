@@ -6,7 +6,7 @@ LeaveFlow demonstrates how an employee submits time off, how the assigned manage
 
 **[Open the live LeaveFlow demo](https://shivamsingh05122005-lab.github.io/employee-leave-management-sap-abap/)** · Explore fictional requests, switch roles and export a report. Changes stay in your browser.
 
-[Run locally](#run-the-browser-demo) · [SAP setup](documentation/sap-setup-guide.md) · [Test record](documentation/test-cases.md) · [40 interview questions](documentation/interview-preparation.md)
+[Run locally](#run-the-browser-demo) · [Eclipse ADT console](abap/cloud/README.md) · [Classic SAP setup](documentation/sap-setup-guide.md) · [Test record](documentation/test-cases.md) · [40 interview questions](documentation/interview-preparation.md)
 
 ![LeaveFlow dashboard in Google Chrome](screenshots/dashboard.png)
 
@@ -18,10 +18,11 @@ Email threads and disconnected spreadsheets make it hard to spot overlapping abs
 
 | Component | Deliverable | Verification |
 |---|---|---|
-| SAP source | Four executable report sources, manager class, checked exception and six ABAP Unit tests | Static abaplint checks only |
+| Classic SAP source | Four executable report sources, manager class, checked exception and six ABAP Unit tests | Static abaplint checks only |
+| ABAP Cloud for Eclipse ADT | Standalone console example using IF_OO_ADT_CLASSRUN, with in-memory leave rules and 12 tests | Cloud syntax lint and local transpiled tests passed |
 | SAP configuration | Manual SE11, SE54, SU20, SU21, PFCG and SNRO instructions | Requires creation and activation in SAP |
 | Interactive simulation | Eight responsive HTML5, CSS3 and vanilla JavaScript views, SVG charts and LocalStorage | Tested in Google Chrome and with Node.js rule checks |
-| Actual SAP execution | SAP GUI, ALV, database writes, roles, locks and ABAP Unit | No SAP system was connected. No execution results are claimed. |
+| SAP backend execution | SAP GUI, ALV, database writes, roles, locks, ADT console and ABAP Unit | Activation and execution in SAP remain unverified. |
 
 ## Run the browser demo
 
@@ -104,7 +105,11 @@ All relationships include the client. The request captures its approver at submi
 
 [Full schema](documentation/database-design.md) · [SE11 field catalog](abap/ddic/transparent-tables.md) · [Business rules](documentation/business-requirements.md)
 
-## SAP installation
+## Eclipse and SAP installation
+
+For a BTP ABAP environment, start with the [Eclipse ADT console class and test include](abap/cloud/README.md). This example runs an in-memory workflow and prints the results through the ADT console interface. It does not require the custom tables or modify business data.
+
+### Classic SAP implementation
 
 Target Standard ABAP 7.50 or later in a dedicated development client. Follow the [installation guide](documentation/sap-setup-guide.md) for the exact object definitions, selection texts, authorizations and optional abapGit export.
 
