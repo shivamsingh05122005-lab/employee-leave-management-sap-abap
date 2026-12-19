@@ -39,7 +39,11 @@ npm install --no-save --package-lock=false playwright-core@1.66.1
 node tests/chrome.cjs
 ```
 
-Set the SAVE_SCREENSHOTS environment variable to 1 for a run to regenerate the four browser screenshots. Tests use isolated storage. They do not reset the user's Chrome profile. Other browser engines, physical phones, live GitHub hosting and screen reader behavior have not been verified.
+Set the SAVE_SCREENSHOTS environment variable to 1 for a run to regenerate the four browser screenshots. Tests use isolated storage. They do not reset the user's Chrome profile. Other browser engines, physical phones and screen reader behavior have not been verified.
+
+## GitHub Pages
+
+The [public demo](https://shivamsingh05122005-lab.github.io/employee-leave-management-sap-abap/) was deployed from `main` and `/docs`. The entry page, stylesheet, four application scripts, icon definitions, logo and font returned HTTP 200. All nine published responses matched the local files byte for byte.
 
 ## ABAP static review
 

@@ -4,7 +4,7 @@
 
 LeaveFlow demonstrates how an employee submits time off, how the assigned manager records a decision and how HR reviews the result. It includes classic SAP ABAP source and a separate interactive browser simulation.
 
-**Live demo** — Pending publication. Replace this line with the URL shown in GitHub Pages settings after deployment.
+**[Open the live LeaveFlow demo](https://shivamsingh05122005-lab.github.io/employee-leave-management-sap-abap/)** · Explore fictional requests, switch roles and export a report. Changes stay in your browser.
 
 [Run locally](#run-the-browser-demo) · [SAP setup](documentation/sap-setup-guide.md) · [Test record](documentation/test-cases.md) · [40 interview questions](documentation/interview-preparation.md)
 
@@ -142,7 +142,7 @@ See the [executed results and SAP test plan](documentation/test-cases.md). The p
 
 ## GitHub Pages deployment
 
-Create an empty repository named `employee-leave-management-sap-abap` on GitHub. From this folder, replace YOUR-USERNAME with your account or organization.
+This project is published from `main` and `/docs`. To deploy your own copy from the ZIP, create an empty repository named `employee-leave-management-sap-abap` on GitHub. From the extracted folder, replace YOUR-USERNAME with your account or organization.
 
 ```sh
 git init -b main
